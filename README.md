@@ -1,6 +1,6 @@
 # Olá, sou Gonçalo Floro
 
-Estudante de **Engenharia Informática** na Universidade de Aveiro (2023-2026), apaixonado por desenvolvimento de jogos, música e tecnologia.
+Estudante de **Engenharia Informática** na Universidade de Aveiro (2023-2026), desenvolvo jogos e música.
 
 ---
 
