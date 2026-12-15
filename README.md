@@ -33,9 +33,18 @@ Acede a todos os meus projetos acadêmicos, de jogos e criativos em:
 
 ---
 
+# Principal account
+
 <div align="center">
       <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api?username=goncalo-floro&show_icons=true&count_private=true&hide_title=true&hide=prs&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px />
       <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api/top-langs/?username=goncalo-floro&layout=compact&hide=html&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px/>
+</div>
+
+# Secondary account
+
+<div align="center">
+      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api?username=goncalofloro&show_icons=true&count_private=true&hide_title=true&hide=prs&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px />
+      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api/top-langs/?username=goncalofloro&layout=compact&hide=html&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px/>
 </div>
 
 ---
