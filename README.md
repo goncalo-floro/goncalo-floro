@@ -1,45 +1,39 @@
-# Olá, sou Gonçalo Floro
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/pauta-escuro.svg">
+  <img src="imagens/pauta-claro.svg" width="100%" alt="Gonçalo Floro, por cima de uma pauta onde uma bola salta de nota em nota">
+</picture>
 
-Estudante de **Engenharia Informática** na Universidade de Aveiro (2023-2026), desenvolvo jogos e música.
+Olá! Estudo Engenharia Informática na Universidade de Aveiro, faço jogos e componho música. Costumo juntar as duas coisas: se entrei num jogo, é provável que a banda sonora também seja minha.
 
----
+Também dou aulas de bateria, por isso o ritmo ali em cima dá mesmo para tocar.
 
-## Tecnologias & Ferramentas
+## Para jogar já
 
-| Categoria          | Tecnologias |
-|--------------------|-------------|
-| **Linguagens**     | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Web**            | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Mobile**         | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) |
-| **Game Dev**       | ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godot-engine&logoColor=white) |
-| **Arte & Design**  | ![Krita](https://img.shields.io/badge/Krita-3BABFF?style=flat&logo=krita&logoColor=white) |
-| **Banco de Dados** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) |
-| **Ferramentas**    | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![MuseScore](https://img.shields.io/badge/MuseScore-1C69B4?style=flat&logo=musescore&logoColor=white)|
+<a href="https://apmds.itch.io/one-more-night"><img src="imagens/one-more-night.jpg" width="32%" alt="One More Night"></a>
+<a href="https://apmds.itch.io/operation-spin"><img src="imagens/operation-spin.jpg" width="32%" alt="Operation Spin"></a>
+<a href="https://reaction-kingdom.netlify.app"><img src="imagens/reaction-kingdom.jpg" width="32%" alt="Reaction Kingdom"></a>
 
----
+**[One More Night](https://apmds.itch.io/one-more-night)** ainda está a crescer. Uma vampira imortal descobre que afinal pode morrer, e tu ajudas com alho, crucifixos e luz do sol. Somos cinco a fazê-lo; a música e o som são meus, e parte do código também. ([código](https://github.com/PJ2D-OneMoreNight/OneMoreNight))
 
-## Meu Portfólio
+**[Operation Spin](https://apmds.itch.io/operation-spin)** foi feito a dois, numa semana de game jam. És um espião com um drone e tens de roubar documentos sem fazer disparar os alarmes. ([código](https://github.com/Apmds/operation-spin))
 
-Acede a todos os meus projetos acadêmicos, de jogos e criativos em:  
-**[goncalo-floro/portfolio](https://github.com/goncalo-floro/portfolio)**
+**[Reaction Kingdom](https://reaction-kingdom.netlify.app)** testa os teus reflexos num reino medieval, sozinho ou contra amigos online. ([código](https://github.com/goncalo-floro/reaction_kingdom))
 
----
+## Também ando a fazer
 
-## Contato
+- **[Boing](https://github.com/goncalo-floro/Boing)**: uma bola que não para de saltar e parte as plataformas onde aterra. Até quatro jogadores na mesma rede.
+- **[Easy Templates](https://github.com/goncalo-floro/easy_templates)**: escolhes um template, dás um nome e as pastas do projeto aparecem feitas. [Dá para experimentar no browser](https://goncalo-floro.github.io/easy_templates/).
+- **[Build By Us](https://buildbyus.github.io)**: uma manta de retalhos onde eu e os meus amigos mostramos o que fazemos.
+- **[Caderno de ideias](https://github.com/goncalo-floro/game_ideas)**: jogos que ainda não existem, como um roguelike com peças de dominó.
 
-- **Email:** goncalo9125@gmail.com  
-- **Email institucional:** goncalofloro@ua.pt  
-- **GitHub:** [goncalo-floro](https://github.com/goncalo-floro) & [goncalofloro](https://github.com/goncalofloro)
+O resto, dos trabalhos da universidade às pautas de um musical, está no **[portfólio](https://github.com/goncalo-floro/portfolio)**.
 
----
+## Com que trabalho
 
-# Principal account
+Os jogos faço-os sobretudo em **Godot**, e às vezes em **Python** com Pygame. Na web uso **JavaScript**, **React** e **Node.js**, com HTML e CSS, e no telemóvel **Flutter**. Também programo em **Java**, e para bases de dados uso **MySQL** e **SQLite**.
 
-<div align="center">
-      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api?username=goncalo-floro&show_icons=true&count_private=true&hide_title=true&hide=prs&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px />
-      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api/top-langs/?username=goncalo-floro&layout=compact&hide=html&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px/>
-</div>
+A música escrevo-a no **MuseScore** e acabo-a no **REAPER**. Quando é preciso desenhar, abro o **Krita**.
 
----
+## Fala comigo
 
-*Perfil atualizado em março de 2026*
+Escreve para [goncalo9125@gmail.com](mailto:goncalo9125@gmail.com) ou, se for coisa da universidade, para [goncalofloro@ua.pt](mailto:goncalofloro@ua.pt). Tenho ainda uma segunda conta aqui no GitHub, [@goncalofloro](https://github.com/goncalofloro).
