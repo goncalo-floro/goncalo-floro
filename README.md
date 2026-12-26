@@ -5,8 +5,6 @@
 
 Olá! Estudo Engenharia Informática na Universidade de Aveiro, faço jogos e componho música. Costumo juntar as duas coisas: se entrei num jogo, é provável que a banda sonora também seja minha.
 
-Também dou aulas de bateria, por isso o ritmo ali em cima dá mesmo para tocar.
-
 ## Para jogar já
 
 <a href="https://apmds.itch.io/one-more-night"><img src="imagens/one-more-night.jpg" width="32%" alt="One More Night"></a>
