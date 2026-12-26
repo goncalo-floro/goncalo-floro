@@ -34,6 +34,13 @@ Os jogos faço-os sobretudo em **Godot**, e às vezes em **Python** com Pygame. 
 
 A música escrevo-a no **MuseScore** e acabo-a no **REAPER**. Quando é preciso desenhar, abro o **Krita**.
 
+## Estatísticas
+
+<div align="center">
+      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api?username=goncalo-floro&show_icons=true&count_private=true&hide_title=true&hide=prs&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px />
+      <img src="https://github-readme-stats-ecru-tau-87.vercel.app/api/top-langs/?username=goncalo-floro&layout=compact&hide=html&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca" height=150px/>
+</div>
+
 ## Fala comigo
 
 Escreve para [goncalo9125@gmail.com](mailto:goncalo9125@gmail.com) ou, se for coisa da universidade, para [goncalofloro@ua.pt](mailto:goncalofloro@ua.pt). Tenho ainda uma segunda conta aqui no GitHub, [@goncalofloro](https://github.com/goncalofloro).
